@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homework IT — практическая работа №7</title>
+  <meta name="description" content="Статический сайт проекта Homework IT: Git, ветки, GitHub Pages.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#">Homework<span>IT</span></a>
+      <nav class="nav" aria-label="Навигация">
+        <a href="#about">О проекте</a>
+        <a href="#steps">Что сделано</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="hero__eyebrow">Практическая работа №7</p>
+        <h1>Git, ветки и публикация сайта</h1>
+        <p class="hero__text">
+          Локальный репозиторий, ветка с доработкой отчета, слияние изменений
+          и статический сайт для GitHub Pages.
+        </p>
+        <a class="button" href="#steps">Посмотреть шаги</a>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <h2>О проекте</h2>
+        <p>
+          Это учебный проект по практической работе №7: освоение базовых
+          команд Git и публикация статического сайта на GitHub Pages.
+          Полный отчет с командами и результатами лежит в файле
+          <code>ОТЧЕТ.md</code> в корне репозитория.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--muted" id="steps">
+      <div class="container">
+        <h2>Что сделано</h2>
+        <div class="cards">
+          <article class="card">
+            <span class="card__icon">1</span>
+            <h3>Локальный репозиторий</h3>
+            <p>Инициализирован Git-репозиторий с веткой <code>main</code> и настроенным автором коммитов.</p>
+          </article>
+          <article class="card">
+            <span class="card__icon">2</span>
+            <h3>Отчет в Git</h3>
+            <p>Создан файл отчета, все шаги зафиксированы коммитами.</p>
+          </article>
+          <article class="card">
+            <span class="card__icon">3</span>
+            <h3>Ветка и слияние</h3>
+            <p>В ветке <code>otchet</code> дополнено описание шагов, изменения слиты в <code>main</code>.</p>
+          </article>
+          <article class="card">
+            <span class="card__icon">4</span>
+            <h3>GitHub Pages</h3>
+            <p>Сайт в папке <code>docs</code> готов к публикации через настройки репозитория GitHub.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <div class="container">
+        <h2>Контакты</h2>
+        <p>
+          Автор: Жайляу Ясмин<br>
+          Email: <a href="mailto:run.to.the.ward@gmail.com">run.to.the.ward@gmail.com</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© 2026 Homework IT</span>
+      <span>Практическая работа №7</span>
+    </div>
+  </footer>
+</body>
+</html>
