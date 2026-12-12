@@ -1,0 +1,8 @@
+body { font-family: Arial; background: #eef; margin: 0; }
+header { background: #48a; color: white; padding: 20px; text-align: center; }
+nav { background: #357; padding: 10px; text-align: center; }
+nav a { color: white; margin: 10px; text-decoration: none; }
+aside { background: #cde; padding: 15px; }
+main { padding: 20px; background: white; }
+footer { background: #48a; color: white; text-align: center; padding: 10px; }
+img { border: 3px solid #48a; border-radius: 8px; }

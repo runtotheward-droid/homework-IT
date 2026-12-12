@@ -4,7 +4,7 @@
 статического сайта на GitHub Pages.
 
 - Полный отчет: [ОТЧЕТ.md](ОТЧЕТ.md)
-- Статический сайт: [docs/index.html](docs/index.html)
+- Статический сайт (из практической работы по HTML): [docs/index.html](docs/index.html)
 
 ## Быстрый старт
 
