@@ -13,4 +13,6 @@ git log --oneline --graph --all
 ```
 
 Сайт можно открыть локально, просто открыв `docs/index.html` в браузере.
-Для GitHub Pages в настройках репозитория выберите ветку `main` и папку `/docs`.
+Опубликованная версия: <https://runtotheward-droid.github.io/homework-IT/>
+(GitHub Pages, ветка `main`, папка `/docs`).
+Репозиторий: <https://github.com/runtotheward-droid/homework-IT>
